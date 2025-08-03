@@ -1,0 +1,9 @@
+japwd_website_github.zip/
+├── index.html
+├── style.css
+├── script.js
+├── laws.json
+├── data/
+│   └── users.json
+├── assets/
+│   └── logo.png (or blank if none used)
